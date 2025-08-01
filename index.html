@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tanu ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffc0cb, #ffe4e1);
+      font-family: 'Arial', sans-serif;
+      color: #333;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-top: 30px;
+      color: #c71585;
+    }
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      transform: rotate(45deg);
+      animation: float 6s infinite ease-in-out;
+    }
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: red;
+      border-radius: 50%;
+    }
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+    @keyframes float {
+      0% { transform: translateY(0) rotate(45deg); opacity: 1; }
+      100% { transform: translateY(-800px) rotate(45deg); opacity: 0; }
+    }
+    .photo {
+      width: 300px;
+      margin: 20px auto;
+      border-radius: 20px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+    .text-block {
+      padding: 20px;
+      background: #fff0f5;
+      border-radius: 10px;
+      max-width: 800px;
+      margin: 20px auto;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Tanu 💖</h1>
+
+  <!-- Animated Hearts -->
+  <script>
+    for (let i = 0; i < 50; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      heart.style.opacity = Math.random();
+      document.body.appendChild(heart);
+    }
+  </script>
+
+  <!-- Photos and Shayris -->
+  <div class="text-block">"Teri muskurahat meri pehchaan hai, tu door hokar bhi mere dil ke itne paas hai..."</div>
+  <img src="images/1000092327.jpg" class="photo">
+  <div class="text-block">"Har lamha socha tujhe, har pal tujhe chaha... meri har dua mein tu hi tha Tanu."</div>
+  <img src="images/1000092328.jpg" class="photo">
+  <div class="text-block">"Tu hai toh har mausam mehekta hai, tu na ho toh dil akela sa lagta hai."</div>
+  <img src="images/1000092329.jpg" class="photo">
+  <div class="text-block">"Main likh doon tujhe har kitaab mein, meri jaan tu hi meri shayari hai."</div>
+  <img src="images/1000092331.jpg" class="photo">
+  <div class="text-block">"Tanu, tu sirf meri nahi, meri har khushi ki wajah hai."</div>
+  <img src="images/1000092333.jpg" class="photo">
+  <img src="images/1000092334.jpg" class="photo">
+  <img src="images/1000092335.jpg" class="photo">
+  <img src="images/1000092336.jpg" class="photo">
+  <img src="images/1000092339.jpg" class="photo">
+  <img src="images/1000092340.jpg" class="photo">
+</body>
+</html>
